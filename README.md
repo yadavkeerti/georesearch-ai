@@ -1,5 +1,3 @@
-# georesearch-ai
-
 # GeoResearch AI
 Multi-agent research-design assistant for geography/GIS. Free-tier friendly.
 
